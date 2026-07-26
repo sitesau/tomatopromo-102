@@ -1,0 +1,18 @@
+{
+  "wheel_id": 128,
+  "structure": "umbrella",
+  "slug": "tomatopromo-102",
+  "project": "lead-generation-toowoomba-costs-t-102",
+  "parent_t1_ref": "tomatopromo-001",
+  "node_role": "feeder",
+  "money_target": "tomatopromo.com",
+  "primary_kw": "lead generation toowoomba costs",
+  "intended_url": "https://sites-26.gitlab.io/lead-generation-toowoomba-costs-t-102/",
+  "links": [
+    {
+      "target_url": "https://lead-generation-toowoomba-t-150.surge.sh/",
+      "anchor": "lead generation toowoomba",
+      "rel": "follow"
+    }
+  ]
+}
